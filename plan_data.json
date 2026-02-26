@@ -1,0 +1,2557 @@
+{
+  "weeks": [
+    {
+      "week": 8,
+      "badge": "F1",
+      "phase": "1",
+      "phase_name": "Grundperiod / Tröskelbas",
+      "start_date": "2026-02-16",
+      "end_date": "2026-02-22",
+      "total_km": 84,
+      "start_weight": 85.0,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare.",
+          "kcal": 2512,
+          "weight": 85.0,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "description": "Jämn Z2 (puls 130-150)",
+          "km": 22,
+          "why": "Aerob baspendel – tid på benen är allt som räknas. Bygger fettförbränning och kapillärtäthet. Puls styr, aldrig över 150.",
+          "kcal": 3176,
+          "weight": 84.9,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns.",
+          "kcal": 2512,
+          "weight": 84.9,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL Z2 22km",
+          "description": "Jämn Z2 (puls 130-150)",
+          "km": 22,
+          "gel": "1 gel + elektrolyter vid km 15 (träna magenvänjning)",
+          "why": "Progressivt pendellångpass – veckans viktigaste pass. Lätt start, progressivt avslut lär kroppen maratonkänslan. Tid på benen + progressivitet = maratonform.",
+          "kcal": 3176,
+          "weight": 84.8,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning.",
+          "kcal": 2512,
+          "weight": 84.7,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2250,
+          "weight": 84.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 9km @ 4:37-4:42/km (tempo feel) + 2km nerv",
+          "km": 13,
+          "gel": "1 gel vid km 8 om >70 min totalt",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2654,
+          "weight": 84.6,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 9,
+      "badge": "F1",
+      "phase": "1",
+      "phase_name": "Grundperiod / Tröskelbas",
+      "start_date": "2026-02-23",
+      "end_date": "2026-03-01",
+      "total_km": 48,
+      "start_weight": 84.5,
+      "days": {
+        "monday": {
+          "title": "Z1 jogg 20-30min",
+          "km": 5,
+          "kcal": 2190,
+          "weight": 84.5,
+          "how": "Gå eller jogga maximalt 30-40 min i absolut lägsta puls. Om du känner dig trött – vila hellre. Inga krav alls.",
+          "why": "Sjukperiod – max Z1 om du springer alls. Promenad är likvärdigt. Kroppen läker, inte tränar."
+        },
+        "tuesday": {
+          "title": "Z1 jogg 20-30min",
+          "km": 5,
+          "kcal": 2190,
+          "weight": 84.4,
+          "how": "Gå eller jogga maximalt 30-40 min i absolut lägsta puls. Om du känner dig trött – vila hellre. Inga krav alls.",
+          "why": "Sjukperiod – max Z1 om du springer alls. Promenad är likvärdigt. Kroppen läker, inte tränar."
+        },
+        "wednesday": {
+          "title": "Z1 jogg 20-30min",
+          "km": 5,
+          "kcal": 2190,
+          "weight": 84.4,
+          "how": "Gå eller jogga maximalt 30-40 min i absolut lägsta puls. Om du känner dig trött – vila hellre. Inga krav alls.",
+          "why": "Sjukperiod – max Z1 om du springer alls. Promenad är likvärdigt. Kroppen läker, inte tränar."
+        },
+        "thursday": {
+          "title": "Z1 jogg 20-30min – sista sjukdagen",
+          "km": 5,
+          "kcal": 2190,
+          "weight": 84.3,
+          "how": "Gå eller jogga maximalt 30-40 min i absolut lägsta puls. Om du känner dig trött – vila hellre. Inga krav alls.",
+          "why": "Sista sjukdagen. Ta det lugnt idag – imorgon är du tillbaka i full träning."
+        },
+        "friday": {
+          "title": "COMEBACK: A:2x8min @ 158-163",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 84.2,
+          "how": "Värm upp 10 min Z2. Kör 2 drag om 8 min (istf 10) med 90 sek vila. Puls max 163 i dragets sista minut. Nerv 10 min. Känn hur kroppen svarar – det viktigaste är att det känns bra.",
+          "why": "Du är tillbaka! 2 drag istf 3 – kroppen har inte glömt. Tröskelstimulansen startar om adaptationen direkt. Nästa vecka kör vi fullt."
+        },
+        "saturday": {
+          "title": "Z1-Z2 40min",
+          "km": 7,
+          "kcal": 2306,
+          "weight": 84.1,
+          "how": "Lugnt jogg, puls 120-140. Dagen efter comeback-tröskeln – aktiv återhämtning. Inga krav.",
+          "why": "Aktiv återhämtning dagen efter comeback. Blodflöde och läkning utan kostnad."
+        },
+        "sunday": {
+          "title": "Z2 12km",
+          "km": 12,
+          "kcal": 2596,
+          "weight": 84.1,
+          "how": "Jämn Z2 (puls 130-148). Sista passet i comeback-veckan. Känn att benen börjar minnas löpningen.",
+          "why": "Avslutar comeback-veckan med aerob volym. Bygger basen som bärs in i nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 10,
+      "badge": "F1",
+      "phase": "1",
+      "phase_name": "Grundperiod / Tröskelbas",
+      "start_date": "2026-03-02",
+      "end_date": "2026-03-08",
+      "total_km": 84,
+      "start_weight": 84.0,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 84.0,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min.",
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "km": 22,
+          "kcal": 3176,
+          "weight": 83.9,
+          "how": "Starta i Z2 direkt, puls 130-150. Håll jämnt tempo – undvik att dra iväg i backar. Puls styr, inte fart. Bär lätt ryggsäck (max 5 kg).",
+          "why": "Aerob baspendel – tid på benen är allt som räknas. Bygger fettförbränning och kapillärtäthet. Puls styr, aldrig över 150.",
+          "description": "Jämn Z2 (puls 130-150)"
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 83.9,
+          "how": "Värm upp 10 min, sedan 5 drag med 90 sek vila. Vila är för kort för full återhämtning – det är meningen. Lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + Nordic curls.",
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns."
+        },
+        "thursday": {
+          "title": "PENDEL Z2 22km",
+          "km": 22,
+          "kcal": 3176,
+          "weight": 83.8,
+          "how": "Starta i Z2 direkt, puls 130-150. Håll jämnt tempo – undvik att dra iväg i backar. Puls styr, inte fart. Bär lätt ryggsäck (max 5 kg).",
+          "why": "Aerob baspendel – tid på benen är allt som räknas. Bygger fettförbränning och kapillärtäthet. Puls styr, aldrig över 150.",
+          "description": "Jämn Z2 (puls 130-150)"
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 83.7,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre. Håll konstant fart drag 1-10. Sista 3 dragen är mentalt test. Nerv 10 min.",
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "kcal": 2250,
+          "weight": 83.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. 90 sek vila mellan set.",
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker."
+        },
+        "sunday": {
+          "title": "2km uppv + 9km @ 4:37-4:42/km + 2km nerv",
+          "km": 13,
+          "kcal": 2810,
+          "weight": 83.6,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:42/km). Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka.",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning."
+        }
+      }
+    },
+    {
+      "week": 11,
+      "badge": "F1",
+      "phase": "1",
+      "phase_name": "Grundperiod / Tröskelbas",
+      "start_date": "2026-03-09",
+      "end_date": "2026-03-15",
+      "total_km": 84,
+      "start_weight": 83.5,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 83.5,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min.",
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "km": 22,
+          "kcal": 3176,
+          "weight": 83.4,
+          "how": "Starta i Z2 direkt, puls 130-150. Håll jämnt tempo – undvik att dra iväg i backar. Puls styr, inte fart. Bär lätt ryggsäck (max 5 kg).",
+          "why": "Aerob baspendel – tid på benen är allt som räknas. Bygger fettförbränning och kapillärtäthet. Puls styr, aldrig över 150.",
+          "description": "Jämn Z2 (puls 130-150)"
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 83.4,
+          "how": "Värm upp 10 min, sedan 5 drag med 90 sek vila. Vila är för kort för full återhämtning – det är meningen. Lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + Nordic curls.",
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns."
+        },
+        "thursday": {
+          "title": "PENDEL Z2 22km",
+          "km": 22,
+          "kcal": 3176,
+          "weight": 83.3,
+          "how": "Starta i Z2 direkt, puls 130-150. Håll jämnt tempo – undvik att dra iväg i backar. Puls styr, inte fart. Bär lätt ryggsäck (max 5 kg).",
+          "why": "Aerob baspendel – tid på benen är allt som räknas. Bygger fettförbränning och kapillärtäthet. Puls styr, aldrig över 150.",
+          "description": "Jämn Z2 (puls 130-150)"
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 83.2,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre. Håll konstant fart drag 1-10. Sista 3 dragen är mentalt test. Nerv 10 min.",
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "kcal": 2480,
+          "weight": 83.1,
+          "how": "Jämn Z2, puls 130-148. Avslappnade axlar, jämn andning.",
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad."
+        },
+        "sunday": {
+          "title": "2km uppv + 9km @ 4:37-4:42/km + 2km nerv",
+          "km": 13,
+          "kcal": 2810,
+          "weight": 83.1,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:42/km). Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka.",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning."
+        }
+      }
+    },
+    {
+      "week": 12,
+      "badge": "F1",
+      "phase": "1",
+      "phase_name": "Grundperiod / Tröskelbas",
+      "start_date": "2026-03-16",
+      "end_date": "2026-03-22",
+      "total_km": 56,
+      "start_weight": 83.0,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "description": "10 min uppv + 3x10' + 10 min nerv",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – håll identisk fart drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig producera och rensa laktat effektivare.",
+          "kcal": 2512,
+          "weight": 83.0,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskelpass. Hjälper kroppen att absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2480,
+          "weight": 82.9,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "description": "10 min uppv + 5x6' + 10 min nerv",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet precis under smärtgränsen och ackumulerar tröskeltid med kortare drag.",
+          "kcal": 2512,
+          "weight": 82.9,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskeldagarna. Hjälper kroppen absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2480,
+          "weight": 82.8,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "description": "10 min uppv + 10x3' + 10 min nerv",
+          "km": 8,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla mellan belastning och återhämtning – direkt relevant för maratonets slutkilometer.",
+          "kcal": 2444,
+          "weight": 82.7,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "1 pass/vecka räcker. Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings vid trötthetslöpning. Gör detta och risken för skada halveras.",
+          "kcal": 2250,
+          "weight": 82.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "Z2 10km",
+          "description": "Lugn avslutning på veckan",
+          "km": 10,
+          "why": "Avslutar veckans trösklar med aerob volym. Signalerar till kroppen att det är dags att återhämta sig och adaptera.",
+          "kcal": 2480,
+          "weight": 82.6,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 13,
+      "badge": "F1",
+      "phase": "1",
+      "phase_name": "Grundperiod / Tröskelbas",
+      "start_date": "2026-03-23",
+      "end_date": "2026-03-29",
+      "total_km": 84,
+      "start_weight": 82.5,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 82.5,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min.",
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "km": 22,
+          "kcal": 3176,
+          "weight": 82.4,
+          "how": "Starta i Z2 direkt, puls 130-150. Håll jämnt tempo – undvik att dra iväg i backar. Puls styr, inte fart. Bär lätt ryggsäck (max 5 kg).",
+          "why": "Aerob baspendel – tid på benen är allt som räknas. Bygger fettförbränning och kapillärtäthet. Puls styr, aldrig över 150.",
+          "description": "Jämn Z2 (puls 130-150)"
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 82.4,
+          "how": "Värm upp 10 min, sedan 5 drag med 90 sek vila. Vila är för kort för full återhämtning – det är meningen. Lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + Nordic curls.",
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns."
+        },
+        "thursday": {
+          "title": "PENDEL Z2 22km",
+          "km": 22,
+          "kcal": 3176,
+          "weight": 82.3,
+          "how": "Starta i Z2 direkt, puls 130-150. Håll jämnt tempo – undvik att dra iväg i backar. Puls styr, inte fart. Bär lätt ryggsäck (max 5 kg).",
+          "why": "Aerob baspendel – tid på benen är allt som räknas. Bygger fettförbränning och kapillärtäthet. Puls styr, aldrig över 150.",
+          "description": "Jämn Z2 (puls 130-150)"
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "kcal": 2512,
+          "weight": 82.2,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre. Håll konstant fart drag 1-10. Sista 3 dragen är mentalt test. Nerv 10 min.",
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "kcal": 2250,
+          "weight": 82.1,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. 90 sek vila mellan set.",
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker."
+        },
+        "sunday": {
+          "title": "2km uppv + 9km @ 4:37-4:42/km + 2km nerv",
+          "km": 13,
+          "kcal": 2810,
+          "weight": 82.1,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:42/km). Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka.",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning."
+        }
+      }
+    },
+    {
+      "week": 14,
+      "badge": "F2",
+      "phase": "2",
+      "phase_name": "Maratonspecifik Stockholm",
+      "start_date": "2026-03-30",
+      "end_date": "2026-04-05",
+      "total_km": 89,
+      "start_weight": 82.0,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 82.0,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 3x5km @ 4:37-4:40/km",
+          "description": "4km uppv + 3x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 22,
+          "gel": "Gel km 10 – öva rätt intag under fart",
+          "why": "Maratonspecifika intervaller på exakt tävlingspace. Tränar muskelminnet för rätt stegfrekvens under ackumulerad trötthet. Här formas sub-3:15.",
+          "kcal": 3440,
+          "weight": 81.9,
+          "how": "Värm upp 4 km Z2. Sedan intervaller med 1 km Z2-jogg vila mellan varje. Håll exakt 4:37/km – inte snabbare. Det är maratonrace-pace, inte 5km-pace. Nerv 2 km. Ta gel vid km 10."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2422,
+          "weight": 81.9,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 26km",
+          "description": "Z2 km 1-22 – sista 4km @ 4:37-4:42/km",
+          "km": 26,
+          "gel": "Gel km 10 + km 20 – elektrolyter var 30 min",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3330,
+          "weight": 81.8,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 81.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2250,
+          "weight": 81.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 10km @ 4:37-4:42/km + 2km nerv",
+          "km": 14,
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2712,
+          "weight": 81.6,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 15,
+      "badge": "DL",
+      "phase": "2",
+      "phase_name": "Maratonspecifik Stockholm",
+      "start_date": "2026-04-06",
+      "end_date": "2026-04-12",
+      "total_km": 93,
+      "start_weight": 81.5,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 81.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 2x5km @ 4:37-4:40/km",
+          "description": "4km uppv + 2x5km + 1km vila + 4km nerv",
+          "km": 22,
+          "gel": "Gel km 10 – öva rätt intag under fart",
+          "why": "Maratonspecifika intervaller på exakt tävlingspace. Tränar muskelminnet för rätt stegfrekvens under ackumulerad trötthet. Här formas sub-3:15.",
+          "kcal": 3440,
+          "weight": 81.4,
+          "how": "Värm upp 4 km Z2. Sedan intervaller med 1 km Z2-jogg vila mellan varje. Håll exakt 4:37/km – inte snabbare. Det är maratonrace-pace, inte 5km-pace. Nerv 2 km. Ta gel vid km 10."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2422,
+          "weight": 81.4,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 22km",
+          "description": "Z2 km 1-20 – sista 2km @ 4:37-4:42/km",
+          "km": 22,
+          "gel": "Gel km 10 + km 17 – elektrolyter var 30 min",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3110,
+          "weight": 81.3,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 81.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2480,
+          "weight": 81.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 8km @ 4:37-4:42/km + 2km nerv",
+          "km": 12,
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2596,
+          "weight": 81.1,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 16,
+      "badge": "F2",
+      "phase": "2",
+      "phase_name": "Maratonspecifik Stockholm",
+      "start_date": "2026-04-13",
+      "end_date": "2026-04-19",
+      "total_km": 97,
+      "start_weight": 81.0,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 81.0,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 4x5km @ 4:37-4:40/km",
+          "description": "4km uppv + 4x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 26,
+          "gel": "Gel km 10 – öva rätt intag under fart",
+          "why": "Maratonspecifika intervaller på exakt tävlingspace. Tränar muskelminnet för rätt stegfrekvens under ackumulerad trötthet. Här formas sub-3:15.",
+          "kcal": 3720,
+          "weight": 80.9,
+          "how": "Värm upp 4 km Z2. Sedan intervaller med 1 km Z2-jogg vila mellan varje. Håll exakt 4:37/km – inte snabbare. Det är maratonrace-pace, inte 5km-pace. Nerv 2 km. Ta gel vid km 10."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2422,
+          "weight": 80.9,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 28km",
+          "description": "Z2 km 1-23 – sista 5km @ 4:37-4:42/km",
+          "km": 28,
+          "gel": "Gel km 10 + km 20 – elektrolyter var 30 min",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3440,
+          "weight": 80.8,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 80.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2250,
+          "weight": 80.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 12km @ 4:37-4:42/km + 2km nerv",
+          "km": 16,
+          "gel": "Gel vid km 9 (mitt i tempopasset) – öva tarmtålighet under fart",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2828,
+          "weight": 80.6,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 17,
+      "badge": "F2",
+      "phase": "2",
+      "phase_name": "Maratonspecifik Stockholm",
+      "start_date": "2026-04-20",
+      "end_date": "2026-04-26",
+      "total_km": 109,
+      "start_weight": 80.5,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 80.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 4x5km @ 4:37-4:40/km",
+          "description": "4km uppv + 4x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 26,
+          "gel": "Gel km 10 – öva rätt intag under fart",
+          "why": "Maratonspecifika intervaller på exakt tävlingspace. Tränar muskelminnet för rätt stegfrekvens under ackumulerad trötthet. Här formas sub-3:15.",
+          "kcal": 3720,
+          "weight": 80.4,
+          "how": "Värm upp 4 km Z2. Sedan intervaller med 1 km Z2-jogg vila mellan varje. Håll exakt 4:37/km – inte snabbare. Det är maratonrace-pace, inte 5km-pace. Nerv 2 km. Ta gel vid km 10."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2422,
+          "weight": 80.4,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 30km",
+          "description": "Z2 km 1-24 – sista 6km @ 4:37-4:42/km",
+          "km": 30,
+          "gel": "Gel km 10 + km 20 – elektrolyter var 30 min",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3550,
+          "weight": 80.3,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 80.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2480,
+          "weight": 80.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 12km @ 4:37-4:42/km + 2km nerv",
+          "km": 16,
+          "gel": "Gel vid km 9 (mitt i tempopasset) – öva tarmtålighet under fart",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2828,
+          "weight": 80.1,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 18,
+      "badge": "F2",
+      "phase": "2",
+      "phase_name": "Maratonspecifik Stockholm",
+      "start_date": "2026-04-27",
+      "end_date": "2026-05-03",
+      "total_km": 107,
+      "start_weight": 80.0,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 80.0,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 5x5km @ 4:37-4:40/km",
+          "description": "4km uppv + 5x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 30,
+          "gel": "Gel km 10 – öva rätt intag under fart",
+          "why": "Maratonspecifika intervaller på exakt tävlingspace. Tränar muskelminnet för rätt stegfrekvens under ackumulerad trötthet. Här formas sub-3:15.",
+          "kcal": 4000,
+          "weight": 79.9,
+          "how": "Värm upp 4 km Z2. Sedan intervaller med 1 km Z2-jogg vila mellan varje. Håll exakt 4:37/km – inte snabbare. Det är maratonrace-pace, inte 5km-pace. Nerv 2 km. Ta gel vid km 10."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2422,
+          "weight": 79.9,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 32km",
+          "description": "Z2 km 1-24 – sista 8km @ 4:37-4:42/km",
+          "km": 32,
+          "gel": "Gel km 10 + km 20 – elektrolyter var 30 min",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3660,
+          "weight": 79.8,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 79.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2250,
+          "weight": 79.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 14km @ 4:37-4:42/km + 2km nerv",
+          "km": 18,
+          "gel": "Gel vid km 9 (mitt i tempopasset) – öva tarmtålighet under fart",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2944,
+          "weight": 79.6,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 19,
+      "badge": "DL",
+      "phase": "2",
+      "phase_name": "Maratonspecifik Stockholm",
+      "start_date": "2026-05-04",
+      "end_date": "2026-05-10",
+      "total_km": 93,
+      "start_weight": 79.5,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 79.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 2x5km @ 4:37-4:40/km",
+          "description": "4km uppv + 2x5km + 1km vila + 4km nerv",
+          "km": 22,
+          "gel": "Gel km 10 – öva rätt intag under fart",
+          "why": "Maratonspecifika intervaller på exakt tävlingspace. Tränar muskelminnet för rätt stegfrekvens under ackumulerad trötthet. Här formas sub-3:15.",
+          "kcal": 3440,
+          "weight": 79.4,
+          "how": "Värm upp 4 km Z2. Sedan intervaller med 1 km Z2-jogg vila mellan varje. Håll exakt 4:37/km – inte snabbare. Det är maratonrace-pace, inte 5km-pace. Nerv 2 km. Ta gel vid km 10."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2422,
+          "weight": 79.4,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 22km",
+          "description": "Z2 km 1-19 – sista 3km @ 4:37-4:42/km",
+          "km": 22,
+          "gel": "Gel km 10 + km 17 – elektrolyter var 30 min",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3110,
+          "weight": 79.3,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2422,
+          "weight": 79.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2480,
+          "weight": 79.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 8km @ 4:37-4:42/km + 2km nerv",
+          "km": 12,
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2596,
+          "weight": 79.1,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 20,
+      "badge": "F3",
+      "phase": "3",
+      "phase_name": "Formtoppning Stockholm",
+      "start_date": "2026-05-11",
+      "end_date": "2026-05-17",
+      "total_km": 79,
+      "start_weight": 79.0,
+      "days": {
+        "monday": {
+          "title": "A:2x10' 158-163",
+          "km": 7,
+          "why": "Tapervecka – nervstimulus utan trötthet. Håll känslan levande, kör 2-3 sek/km lugnare än vanligt.",
+          "kcal": 2376,
+          "weight": 79.0,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "PENDEL Z1-Z2",
+          "description": "22km lugnt – trappa ner",
+          "km": 22,
+          "why": "Bibehåll pendeln men sänk intensiteten. Muskelminnet av löpning behövs – tröttheten behövs inte. Puls aldrig över 148.",
+          "kcal": 3176,
+          "weight": 78.9,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "B:3x6' 158-163+k",
+          "km": 6,
+          "why": "Tapervecka – bevara tröskelsignalen med reducerad volym. Benen ska kännas lätta och snabba.",
+          "kcal": 2308,
+          "weight": 78.9,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL Z1-Z2",
+          "description": "22km lugnt",
+          "km": 22,
+          "why": "Sista längre pass innan lopp. Hål puls i Z1-Z2, känn att benen är lätta och snabba.",
+          "kcal": 3176,
+          "weight": 78.8,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": {
+          "title": "C:4x3' 158-163",
+          "km": 5,
+          "why": "Nervpasset inför Stockholm – kort, fräscht, bekräftar att formen sitter. Puls aldrig över 165.",
+          "kcal": 2240,
+          "weight": 78.7,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka/Z2 30'",
+          "km": 5,
+          "why": "Tapervecka – kort underhåll. Ingen trötthet, bara nervstimulus.",
+          "kcal": 2250,
+          "weight": 78.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "12km @ Stockholmspace",
+          "description": "4:37-4:42/km",
+          "km": 12,
+          "why": "Sista maratonpace-pass inför taper. Bekräftar att farten sitter. Ska kännas lätt – om det inte gör det, vila mer.",
+          "kcal": 2716,
+          "weight": 78.6,
+          "how": "Genomför passet enligt beskrivningen ovan med fokus på rätt puls och kontrollerad fart."
+        }
+      }
+    },
+    {
+      "week": 21,
+      "badge": "F3",
+      "phase": "3",
+      "phase_name": "Formtoppning Stockholm",
+      "start_date": "2026-05-18",
+      "end_date": "2026-05-24",
+      "total_km": 66,
+      "start_weight": 78.5,
+      "days": {
+        "monday": {
+          "title": "Z1 latt 25'",
+          "km": 4,
+          "why": "Taper – aktivera cirkulationen utan att belasta muskler. Puls under 120.",
+          "kcal": 2132,
+          "weight": 78.5,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        },
+        "tuesday": {
+          "title": "PENDEL Z1 22km",
+          "description": "OBS: 8 dgr kvar – max Z1-Z2",
+          "km": 22,
+          "why": "En vecka kvar – sänk intensiteten men behåll rörelsen. Puls max 140.",
+          "kcal": 3176,
+          "weight": 78.4,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "Z1 latt 20'",
+          "km": 3,
+          "why": "Minimal rörelse för att hålla benen lösa. Inga krav – gå om du föredrar.",
+          "kcal": 2074,
+          "weight": 78.4,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        },
+        "thursday": {
+          "title": "PENDEL Z1 22km",
+          "description": "OBS: 6 dgr kvar – max Z1",
+          "km": 22,
+          "why": "Sex dagar till lopp – pendeln görs men på absolut låg puls. Rör benen, spara allt annat.",
+          "kcal": 3176,
+          "weight": 78.3,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": {
+          "title": "Z1 latt 20'",
+          "km": 3,
+          "why": "Minimal rörelse för att hålla benen lösa. Inga krav – gå om du föredrar.",
+          "kcal": 2074,
+          "weight": 78.2,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        },
+        "saturday": {
+          "title": "Nerv 30' – 4x100m stretchlopp",
+          "km": 4,
+          "why": "Aktiverar snabbheten utan trötthet. Stretchloppen (100m i tävlingstakt) signalerar till nervsystemet vad som väntar imorgon.",
+          "kcal": 2132,
+          "weight": 78.1,
+          "how": "20-30 min lätt Z1 jogg (puls max 120). Sedan 4×100m i tävlingstakt (inte spurt) med 90 sek gångvila. Avslutar med 5 min stretching. Känn att benen studsar och är snabba."
+        },
+        "sunday": {
+          "title": "Z2 latt 45'",
+          "description": "Vila inför race-veckan",
+          "km": 8,
+          "why": "Sista längre pass i taper. Låg puls, känn att benen är lätta. Du är redo.",
+          "kcal": 2364,
+          "weight": 78.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 22,
+      "badge": "TAV",
+      "phase": "3",
+      "phase_name": "Formtoppning Stockholm",
+      "start_date": "2026-05-25",
+      "end_date": "2026-05-31",
+      "total_km": 0,
+      "start_weight": 78.0,
+      "days": {
+        "monday": {
+          "title": "Z1 latt 20'",
+          "km": 3,
+          "why": "Minimal rörelse för att hålla benen lösa. Inga krav – gå om du föredrar.",
+          "kcal": 2074,
+          "weight": 78.0,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        },
+        "tuesday": {
+          "title": "PENDEL Z1 22km",
+          "description": "OBS: 4 dgr före lopp – max Z1",
+          "km": 22,
+          "why": "4 dagar till lopp – pendeln måste göras på Z1. Puls under 130. Mål: transport, inte träning.",
+          "kcal": 3176,
+          "weight": 78.0,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "Z1 latt 15'",
+          "km": 2,
+          "why": "Dagen innan lopp – 15 min räcker. Aktiverar utan att trötta.",
+          "kcal": 2016,
+          "weight": 78.0,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        },
+        "thursday": {
+          "title": "Z1 jogg 20'",
+          "description": "OBS: 2 dgr före lopp – max 20 min",
+          "km": 3,
+          "why": "Sista rörelsepass. Håll puls under 120. Fokus på att känna dig lätt och pigg.",
+          "kcal": 2074,
+          "weight": 77.9,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        },
+        "friday": null,
+        "saturday": {
+          "title": "STOCKHOLM 30 maj",
+          "description": "42km",
+          "km": 42,
+          "why": "Negativ split: km 0-10 lugnt (4:44-4:47/km), km 10-30 stabilt (4:37-4:40/km), km 30+ ge allt. Gel km 15/22/30/36. Elektrolyter vid varje station.",
+          "kcal": 4756,
+          "weight": 77.9,
+          "how": "Ställ upp i rätt startfålla. Starta lugnt (4:44-4:47/km) även om alla springer förbi – det lönar sig vid km 30. Passera halvmaraton på ~1:37-1:38. Km 25+ börja pressa lätt. Km 35+ ge allt. Gel EXAKT vid km 15, 22, 30 och 36."
+        },
+        "sunday": {
+          "title": "Vila / återhämtning",
+          "km": 0,
+          "why": "Dagen efter maraton – vila är träning. Kroppen reparerar sig och du blir starkare. Promenera om du vill röra dig.",
+          "kcal": 1900,
+          "weight": 77.9,
+          "how": "Vila är träning. Om du absolut vill röra dig: 20-30 min promenad i lugnt tempo. Inget joggande. Fokus på sömn, mat och vätskeintag. Du blir starkare av att vila nu."
+        }
+      }
+    },
+    {
+      "week": 23,
+      "badge": "REC",
+      "phase": "4",
+      "phase_name": "Återhämtning & Rebuild",
+      "start_date": "2026-06-01",
+      "end_date": "2026-06-07",
+      "total_km": 77,
+      "start_weight": 77.9,
+      "days": {
+        "monday": {
+          "title": "Z1-Z2 30'",
+          "km": 5,
+          "why": "Post-Stockholm första löppass. Absolut ingen press – gå om det behövs. Syftet är cirkulationsökning, inte träning.",
+          "kcal": 2533,
+          "weight": 77.9,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        },
+        "tuesday": {
+          "title": "Z2 pendel 22km",
+          "description": "Lugn takt, ingen struktur",
+          "km": 22,
+          "why": "Post-Stockholm recovery. Kroppen behöver rörelse men inte stress. Lugn pendel påskyndar läkning och håller löprytmen vid liv.",
+          "kcal": 3519,
+          "weight": 77.8,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "Z2 30'",
+          "km": 5,
+          "why": "Aerob minipas. Håller löprytmen levande utan kostnad. Perfekt aktiv vila.",
+          "kcal": 2533,
+          "weight": 77.8,
+          "how": "Starta i Z2 (puls 125-145). Känn att du kan hålla ett samtal under hela passet. Sänk tempot i backar – puls styr, inte fart. Ingen uppvärmning behövs; de första kilometrarna IS uppvärmningen."
+        },
+        "thursday": {
+          "title": "Z2 pendel 22km",
+          "description": "Lugn takt",
+          "km": 22,
+          "why": "Recovery-pendel. Aerob rörelse utan krav. Lät kroppen absorbera Stockholmsloppet och börja återhämtningen.",
+          "kcal": 3519,
+          "weight": 77.8,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": {
+          "title": "Vila/Z1 20'",
+          "km": 3,
+          "why": "Recovery-vecka – välj vila om benen är tunga. Z1-jogg om du känner för det.",
+          "kcal": 2417,
+          "weight": 77.8,
+          "how": "Vila är träning. Om du absolut vill röra dig: 20-30 min promenad i lugnt tempo. Inget joggande. Fokus på sömn, mat och vätskeintag. Du blir starkare av att vila nu."
+        },
+        "saturday": {
+          "title": "Z2 45'",
+          "km": 8,
+          "why": "Aerob volym och återhämtning. Bygger kapillärtäthet utan att belasta. Puls max 148.",
+          "kcal": 2707,
+          "weight": 77.8,
+          "how": "Starta i Z2 (puls 125-145). Känn att du kan hålla ett samtal under hela passet. Sänk tempot i backar – puls styr, inte fart. Ingen uppvärmning behövs; de första kilometrarna IS uppvärmningen."
+        },
+        "sunday": {
+          "title": "12km @ Stockholmspace",
+          "description": "4:37-4:42/km (lätt)",
+          "km": 12,
+          "why": "Första maratonpace-passet efter Stockholm. Lät och kontrolleratt – känn att benen börjar minnas farten.",
+          "kcal": 3059,
+          "weight": 77.7,
+          "how": "Genomför passet enligt beskrivningen ovan med fokus på rätt puls och kontrollerad fart."
+        }
+      }
+    },
+    {
+      "week": 24,
+      "badge": "REC",
+      "phase": "4",
+      "phase_name": "Återhämtning & Rebuild",
+      "start_date": "2026-06-08",
+      "end_date": "2026-06-14",
+      "total_km": 56,
+      "start_weight": 77.7,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "description": "10 min uppv + 3x10' + 10 min nerv",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – håll identisk fart drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig producera och rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 77.7,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskelpass. Hjälper kroppen att absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 77.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "description": "10 min uppv + 5x6' + 10 min nerv",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet precis under smärtgränsen och ackumulerar tröskeltid med kortare drag.",
+          "kcal": 2855,
+          "weight": 77.7,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskeldagarna. Hjälper kroppen absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 77.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "description": "10 min uppv + 10x3' + 10 min nerv",
+          "km": 8,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla mellan belastning och återhämtning – direkt relevant för maratonets slutkilometer.",
+          "kcal": 2787,
+          "weight": 77.6,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "1 pass/vecka räcker. Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings vid trötthetslöpning. Gör detta och risken för skada halveras.",
+          "kcal": 2593,
+          "weight": 77.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "Z2 10km",
+          "description": "Lugn avslutning på veckan",
+          "km": 10,
+          "why": "Avslutar veckans trösklar med aerob volym. Signalerar till kroppen att det är dags att återhämta sig och adaptera.",
+          "kcal": 2823,
+          "weight": 77.6,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 25,
+      "badge": "F4",
+      "phase": "4",
+      "phase_name": "Återhämtning & Rebuild",
+      "start_date": "2026-06-15",
+      "end_date": "2026-06-21",
+      "total_km": 96,
+      "start_weight": 77.6,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 77.6,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "description": "Z2 lugnt (puls 130-150)",
+          "km": 22,
+          "why": "Återuppbyggnadspendel efter Stockholm. Aerob stimuli utan stress. Lät kroppen återhämta sig och bygg sedan bas igen.",
+          "kcal": 3519,
+          "weight": 77.6,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns.",
+          "kcal": 2855,
+          "weight": 77.5,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 22km",
+          "description": "Z2 km 1-19 – sista 3km @ 4:37-4:42/km",
+          "km": 22,
+          "gel": "Gel km 10 + km 16 – öva maratonprotokoll",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3453,
+          "weight": 77.5,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning.",
+          "kcal": 2855,
+          "weight": 77.5,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2823,
+          "weight": 77.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 11km @ 4:37-4:42/km + 2km nerv",
+          "km": 15,
+          "gel": "Gel vid km 9 – öva intag under maratontempo",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 3113,
+          "weight": 77.4,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 26,
+      "badge": "F4",
+      "phase": "4",
+      "phase_name": "Återhämtning & Rebuild",
+      "start_date": "2026-06-22",
+      "end_date": "2026-06-28",
+      "total_km": 87,
+      "start_weight": 77.4,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 77.4,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "description": "Z2 lugnt (puls 130-150)",
+          "km": 22,
+          "why": "Återuppbyggnadspendel efter Stockholm. Aerob stimuli utan stress. Lät kroppen återhämta sig och bygg sedan bas igen.",
+          "kcal": 3519,
+          "weight": 77.4,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns.",
+          "kcal": 2855,
+          "weight": 77.4,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 24km",
+          "description": "Z2 km 1-19 – sista 5km @ 4:37-4:42/km",
+          "km": 24,
+          "gel": "Gel km 10 + km 18 – öva maratonprotokoll",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3563,
+          "weight": 77.4,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning.",
+          "kcal": 2855,
+          "weight": 77.3,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2593,
+          "weight": 77.3,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 10km @ 4:37-4:42/km + 2km nerv",
+          "km": 14,
+          "gel": "Gel vid km 9 – öva intag under maratontempo",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 3055,
+          "weight": 77.3,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 27,
+      "badge": "F4",
+      "phase": "4",
+      "phase_name": "Återhämtning & Rebuild",
+      "start_date": "2026-06-29",
+      "end_date": "2026-07-05",
+      "total_km": 100,
+      "start_weight": 77.3,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 77.3,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "description": "Z2 lugnt (puls 130-150)",
+          "km": 22,
+          "why": "Återuppbyggnadspendel efter Stockholm. Aerob stimuli utan stress. Lät kroppen återhämta sig och bygg sedan bas igen.",
+          "kcal": 3519,
+          "weight": 77.3,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns.",
+          "kcal": 2855,
+          "weight": 77.2,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 26km",
+          "description": "Z2 km 1-19 – sista 7km @ 4:37-4:42/km",
+          "km": 26,
+          "gel": "Gel km 10 + km 20 – öva maratonprotokoll",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3673,
+          "weight": 77.2,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning.",
+          "kcal": 2855,
+          "weight": 77.2,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2823,
+          "weight": 77.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 11km @ 4:37-4:42/km + 2km nerv",
+          "km": 15,
+          "gel": "Gel vid km 9 – öva intag under maratontempo",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 3113,
+          "weight": 77.2,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 28,
+      "badge": "F4",
+      "phase": "4",
+      "phase_name": "Återhämtning & Rebuild",
+      "start_date": "2026-07-06",
+      "end_date": "2026-07-12",
+      "total_km": 91,
+      "start_weight": 77.1,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – farten ska vara identisk drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 77.1,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "PENDEL Z2 22km",
+          "description": "Z2 lugnt (puls 130-150)",
+          "km": 22,
+          "why": "Återuppbyggnadspendel efter Stockholm. Aerob stimuli utan stress. Lät kroppen återhämta sig och bygg sedan bas igen.",
+          "kcal": 3519,
+          "weight": 77.1,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet vid ansträngningsnivån precis under din smärtgräns.",
+          "kcal": 2855,
+          "weight": 77.1,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 28km",
+          "description": "Z2 km 1-19 – sista 9km @ 4:37-4:42/km",
+          "km": 28,
+          "gel": "Gel km 10 + km 22 – öva maratonprotokoll",
+          "why": "Rebuild-långpass med progressivt avslut. Återvänjning vid maratondistans och -fart. Torsdagen är veckans viktigaste pass.",
+          "kcal": 3783,
+          "weight": 77.1,
+          "how": "Starta i Z2 (puls 130-148) de första 75-80% av distansen. Sista 4-8 km: progressivt upp till Stockholmspace (4:37-4:40/km). Känn att du faktiskt kan hålla farten – det är inte max, det är kontrollerad styrka. Ta gel var 40-45 min."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "km": 9,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla – direkt relevant för maratonets oregelbundna slutbelastning.",
+          "kcal": 2855,
+          "weight": 77.1,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2593,
+          "weight": 77.0,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 10km @ 4:37-4:42/km + 2km nerv",
+          "km": 14,
+          "gel": "Gel vid km 9 – öva intag under maratontempo",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 3055,
+          "weight": 77.0,
+          "how": "Värm upp 2 km lugnt. Mellansektion i exakt Stockholmspace (4:37-4:40/km) – känn hur rätt fart sitter i kroppen. Nerv 2 km Z2. Ska inte kännas max – om det gör det, vila mer nästa vecka."
+        }
+      }
+    },
+    {
+      "week": 29,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-07-13",
+      "end_date": "2026-07-19",
+      "total_km": 66,
+      "start_weight": 77.0,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "description": "10 min uppv + 3x10' + 10 min nerv",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – håll identisk fart drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig producera och rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 77.0,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskelpass. Hjälper kroppen att absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 77.0,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "description": "10 min uppv + 5x6' + 10 min nerv",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet precis under smärtgränsen och ackumulerar tröskeltid med kortare drag.",
+          "kcal": 2855,
+          "weight": 77.0,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskeldagarna. Hjälper kroppen absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 76.9,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "description": "10 min uppv + 10x3' + 10 min nerv",
+          "km": 8,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla mellan belastning och återhämtning – direkt relevant för maratonets slutkilometer.",
+          "kcal": 2787,
+          "weight": 76.9,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Z1 10km / Vila",
+          "km": 10,
+          "why": "Aktiv återhämtning eller vila – välj efter hur benen känns. Inga krav, bara rörelse.",
+          "kcal": 2823,
+          "weight": 76.9,
+          "how": "Vila är träning. Om du absolut vill röra dig: 20-30 min promenad i lugnt tempo. Inget joggande. Fokus på sömn, mat och vätskeintag. Du blir starkare av att vila nu."
+        },
+        "sunday": {
+          "title": "Z2 10km",
+          "description": "Lugn avslutning på veckan",
+          "km": 10,
+          "why": "Avslutar veckans trösklar med aerob volym. Signalerar till kroppen att det är dags att återhämta sig och adaptera.",
+          "kcal": 2823,
+          "weight": 76.9,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 30,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-07-20",
+      "end_date": "2026-07-26",
+      "total_km": 56,
+      "start_weight": 76.9,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "description": "10 min uppv + 3x10' + 10 min nerv",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – håll identisk fart drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig producera och rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 76.9,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskelpass. Hjälper kroppen att absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 76.8,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "description": "10 min uppv + 5x6' + 10 min nerv",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet precis under smärtgränsen och ackumulerar tröskeltid med kortare drag.",
+          "kcal": 2855,
+          "weight": 76.8,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskeldagarna. Hjälper kroppen absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 76.8,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "description": "10 min uppv + 10x3' + 10 min nerv",
+          "km": 8,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla mellan belastning och återhämtning – direkt relevant för maratonets slutkilometer.",
+          "kcal": 2787,
+          "weight": 76.8,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "1 pass/vecka räcker. Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings vid trötthetslöpning. Gör detta och risken för skada halveras.",
+          "kcal": 2593,
+          "weight": 76.8,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "Z2 10km",
+          "description": "Lugn avslutning på veckan",
+          "km": 10,
+          "why": "Avslutar veckans trösklar med aerob volym. Signalerar till kroppen att det är dags att återhämta sig och adaptera.",
+          "kcal": 2823,
+          "weight": 76.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 31,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-07-27",
+      "end_date": "2026-08-02",
+      "total_km": 66,
+      "start_weight": 76.7,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "description": "10 min uppv + 3x10' + 10 min nerv",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – håll identisk fart drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig producera och rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 76.7,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskelpass. Hjälper kroppen att absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 76.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "description": "10 min uppv + 5x6' + 10 min nerv",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet precis under smärtgränsen och ackumulerar tröskeltid med kortare drag.",
+          "kcal": 2855,
+          "weight": 76.7,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskeldagarna. Hjälper kroppen absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 76.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "description": "10 min uppv + 10x3' + 10 min nerv",
+          "km": 8,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla mellan belastning och återhämtning – direkt relevant för maratonets slutkilometer.",
+          "kcal": 2787,
+          "weight": 76.6,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Z1 10km / Vila",
+          "km": 10,
+          "why": "Aktiv återhämtning eller vila – välj efter hur benen känns. Inga krav, bara rörelse.",
+          "kcal": 2823,
+          "weight": 76.6,
+          "how": "Vila är träning. Om du absolut vill röra dig: 20-30 min promenad i lugnt tempo. Inget joggande. Fokus på sömn, mat och vätskeintag. Du blir starkare av att vila nu."
+        },
+        "sunday": {
+          "title": "Z2 10km",
+          "description": "Lugn avslutning på veckan",
+          "km": 10,
+          "why": "Avslutar veckans trösklar med aerob volym. Signalerar till kroppen att det är dags att återhämta sig och adaptera.",
+          "kcal": 2823,
+          "weight": 76.6,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 32,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-08-03",
+      "end_date": "2026-08-09",
+      "total_km": 56,
+      "start_weight": 76.6,
+      "days": {
+        "monday": {
+          "title": "A:3x10' 158-165",
+          "description": "10 min uppv + 3x10' + 10 min nerv",
+          "km": 9,
+          "why": "Sammanhängande tröskeltid – håll identisk fart drag 1-3. Höjer mjölksyratröskeln och löpekonomin. Kroppen lär sig producera och rensa laktat effektivare.",
+          "kcal": 2855,
+          "weight": 76.6,
+          "how": "Värm upp 10 min Z2, sedan 3 drag med 90 sek vila däremellan. Farten ska vara exakt identisk drag 1-3 – börja för lugnt snarare än för hårt. Puls 158-165 under dragets sista minut. Nerv 10 min. Total tid ~40 min."
+        },
+        "tuesday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskelpass. Hjälper kroppen att absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 76.6,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "wednesday": {
+          "title": "B:5x6' 158-165+k",
+          "description": "10 min uppv + 5x6' + 10 min nerv",
+          "km": 9,
+          "why": "90 sek vila räcker inte för full återhämtning – det är meningen. Bygger uthållighet precis under smärtgränsen och ackumulerar tröskeltid med kortare drag.",
+          "kcal": 2855,
+          "weight": 76.5,
+          "how": "Som B-pass men lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "Z2 10km",
+          "description": "Jämn aerob, puls 125-148",
+          "km": 10,
+          "why": "Aerob återhämtning mellan tröskeldagarna. Hjälper kroppen absorbera gårdagens stimuli. Puls och pratfart är enda krav.",
+          "kcal": 2823,
+          "weight": 76.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "friday": {
+          "title": "C:10x3' 160-165",
+          "description": "10 min uppv + 10x3' + 10 min nerv",
+          "km": 8,
+          "why": "Korta drag tillåter marginellt högre fart. Tränar hjärtat att snabbt växla mellan belastning och återhämtning – direkt relevant för maratonets slutkilometer.",
+          "kcal": 2787,
+          "weight": 76.5,
+          "how": "Värm upp 10 min, sedan 10 korta drag med 60 sek vila. Farten kan vara marginellt högre än A och B. Håll dragens fart konstant drag 1-10. Sista 3 dragen är mentalt test – kroppen klarar det. Nerv 10 min."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "1 pass/vecka räcker. Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings vid trötthetslöpning. Gör detta och risken för skada halveras.",
+          "kcal": 2593,
+          "weight": 76.5,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "Z2 10km",
+          "description": "Lugn avslutning på veckan",
+          "km": 10,
+          "why": "Avslutar veckans trösklar med aerob volym. Signalerar till kroppen att det är dags att återhämta sig och adaptera.",
+          "kcal": 2823,
+          "weight": 76.4,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 33,
+      "badge": "DL",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-08-10",
+      "end_date": "2026-08-16",
+      "total_km": 93,
+      "start_weight": 76.4,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 76.4,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 2x5km @ 4:30-4:35/km",
+          "description": "4km uppv + 2x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 22,
+          "gel": "Gel km 10 + var 30 min – exakt loppprotokoll",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 3783,
+          "weight": 76.4,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2765,
+          "weight": 76.4,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 22km",
+          "description": "Jämn Z2 – deload",
+          "km": 22,
+          "gel": "Gel km 10 + km 16 + km 19 – öva 3 gels",
+          "why": "Veckans nyckelpass. Progressivt avslut i Frankfurtpace under trötthet. Kroppen måste lära sig detta – det går inte att improvisera på tävlingsdagen.",
+          "kcal": 3453,
+          "weight": 76.4,
+          "how": "Starta i Z2 de första 75% av distansen. Sista 6-10 km: progressivt upp till Frankfurtpace (4:16-4:22/km). Kroppen är trött – det är exakt poängen. Håll kadensen hög (185+) när farten stiger. Ta gel var 35-40 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 76.3,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2823,
+          "weight": 76.3,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 8km @ 4:35/km + 2km nerv (DL)",
+          "km": 12,
+          "gel": "Gel vid km 9 – öva under Frankfurtfart",
+          "why": "Frankfurtspecifikt söndagspass. Progressivt eller HM-farts-intervaller – båda bygger buffert ovanför tävlingspace. Söndagen är veckans race-rehearsal.",
+          "kcal": 2939,
+          "weight": 76.3,
+          "how": "Värm upp 2 km. Mellansektion i Frankfurtpace (4:16-4:22/km) – fokus på kontroll och ekonomi. Nerv 2 km. Det är HÄR pacekänslan byggs. Notera om det känns lätt eller hårt."
+        }
+      }
+    },
+    {
+      "week": 34,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-08-17",
+      "end_date": "2026-08-23",
+      "total_km": 98,
+      "start_weight": 76.3,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 76.3,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 4x5km @ 4:18-4:22/km",
+          "description": "4km uppv + 4x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 26,
+          "gel": "Gel km 10 + var 30 min – exakt loppprotokoll",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 4063,
+          "weight": 76.3,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2765,
+          "weight": 76.2,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 30km",
+          "description": "Z2 km 1-24 – sista 6km @ 4:18-4:22/km",
+          "km": 30,
+          "gel": "Gel km 10 + km 20 + km 25 – öva 3 gels",
+          "why": "Veckans nyckelpass. Progressivt avslut i Frankfurtpace under trötthet. Kroppen måste lära sig detta – det går inte att improvisera på tävlingsdagen.",
+          "kcal": 3893,
+          "weight": 76.2,
+          "how": "Starta i Z2 de första 75% av distansen. Sista 6-10 km: progressivt upp till Frankfurtpace (4:16-4:22/km). Kroppen är trött – det är exakt poängen. Håll kadensen hög (185+) när farten stiger. Ta gel var 35-40 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 76.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2593,
+          "weight": 76.2,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "Z2 latt 60' – veckan är tung",
+          "km": 15,
+          "why": "Frankfurtspecifikt söndagspass. Progressivt eller HM-farts-intervaller – båda bygger buffert ovanför tävlingspace. Söndagen är veckans race-rehearsal.",
+          "kcal": 3113,
+          "weight": 76.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 35,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-08-24",
+      "end_date": "2026-08-30",
+      "total_km": 112,
+      "start_weight": 76.1,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 76.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 4x5km @ 4:18-4:22/km",
+          "description": "4km uppv + 4x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 26,
+          "gel": "Gel km 10 + var 30 min – exakt loppprotokoll",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 4063,
+          "weight": 76.1,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2765,
+          "weight": 76.1,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 34km",
+          "description": "Z2 km 1-28 – sista 6km @ 4:18-4:22/km",
+          "km": 34,
+          "gel": "Gel km 10 + km 20 + km 25 – öva 3 gels",
+          "why": "Veckans nyckelpass. Progressivt avslut i Frankfurtpace under trötthet. Kroppen måste lära sig detta – det går inte att improvisera på tävlingsdagen.",
+          "kcal": 4113,
+          "weight": 76.1,
+          "how": "Starta i Z2 de första 75% av distansen. Sista 6-10 km: progressivt upp till Frankfurtpace (4:16-4:22/km). Kroppen är trött – det är exakt poängen. Håll kadensen hög (185+) när farten stiger. Ta gel var 35-40 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 76.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2823,
+          "weight": 76.0,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "Z2 latt 60' – veckan är tung",
+          "km": 15,
+          "why": "Frankfurtspecifikt söndagspass. Progressivt eller HM-farts-intervaller – båda bygger buffert ovanför tävlingspace. Söndagen är veckans race-rehearsal.",
+          "kcal": 3113,
+          "weight": 76.0,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        }
+      }
+    },
+    {
+      "week": 36,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-08-31",
+      "end_date": "2026-09-06",
+      "total_km": 106,
+      "start_weight": 76.0,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 76.0,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 5x5km @ 4:16-4:20/km",
+          "description": "4km uppv + 5x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 30,
+          "gel": "Gel km 10 + var 30 min – exakt loppprotokoll",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 4343,
+          "weight": 76.0,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2765,
+          "weight": 76.0,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 32km",
+          "description": "Z2 km 1-24 – sista 8km @ 4:16-4:20/km",
+          "km": 32,
+          "gel": "Gel km 10 + km 20 + km 25 – öva 3 gels",
+          "why": "Veckans nyckelpass. Progressivt avslut i Frankfurtpace under trötthet. Kroppen måste lära sig detta – det går inte att improvisera på tävlingsdagen.",
+          "kcal": 4003,
+          "weight": 75.9,
+          "how": "Starta i Z2 de första 75% av distansen. Sista 6-10 km: progressivt upp till Frankfurtpace (4:16-4:22/km). Kroppen är trött – det är exakt poängen. Håll kadensen hög (185+) när farten stiger. Ta gel var 35-40 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 75.9,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2593,
+          "weight": 75.9,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 13km @ 4:16-4:22/km + 2km nerv",
+          "km": 17,
+          "gel": "Gel vid km 9 – öva under Frankfurtfart",
+          "why": "Frankfurtspecifikt söndagspass. Progressivt eller HM-farts-intervaller – båda bygger buffert ovanför tävlingspace. Söndagen är veckans race-rehearsal.",
+          "kcal": 3229,
+          "weight": 75.9,
+          "how": "Värm upp 2 km. Mellansektion i Frankfurtpace (4:16-4:22/km) – fokus på kontroll och ekonomi. Nerv 2 km. Det är HÄR pacekänslan byggs. Notera om det känns lätt eller hårt."
+        }
+      }
+    },
+    {
+      "week": 37,
+      "badge": "DL",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-13",
+      "total_km": 94,
+      "start_weight": 75.9,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 75.9,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 3x5km @ 4:20-4:24/km",
+          "description": "4km uppv + 3x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 22,
+          "gel": "Gel km 10 + var 30 min – exakt loppprotokoll",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 3783,
+          "weight": 75.8,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2765,
+          "weight": 75.8,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 22km",
+          "description": "Jämn Z2 – deload",
+          "km": 22,
+          "gel": "Gel km 10 + km 16 + km 19 – öva 3 gels",
+          "why": "Veckans nyckelpass. Progressivt avslut i Frankfurtpace under trötthet. Kroppen måste lära sig detta – det går inte att improvisera på tävlingsdagen.",
+          "kcal": 3453,
+          "weight": 75.8,
+          "how": "Starta i Z2 de första 75% av distansen. Sista 6-10 km: progressivt upp till Frankfurtpace (4:16-4:22/km). Kroppen är trött – det är exakt poängen. Håll kadensen hög (185+) när farten stiger. Ta gel var 35-40 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 75.8,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 60'",
+          "km": 10,
+          "why": "Aerob bas – bygger fettförbränning och kapillärtäthet utan kostnad. Ju mer tid i Z2, desto effektivare sparas glykogen till tävlingens kritiska slutkilometer.",
+          "kcal": 2823,
+          "weight": 75.8,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 9km @ 4:20-4:25/km + 2km nerv (DL)",
+          "km": 13,
+          "gel": "Gel vid km 9 – öva under Frankfurtfart",
+          "why": "Frankfurtspecifikt söndagspass. Progressivt eller HM-farts-intervaller – båda bygger buffert ovanför tävlingspace. Söndagen är veckans race-rehearsal.",
+          "kcal": 2997,
+          "weight": 75.7,
+          "how": "Värm upp 2 km. Mellansektion i Frankfurtpace (4:16-4:22/km) – fokus på kontroll och ekonomi. Nerv 2 km. Det är HÄR pacekänslan byggs. Notera om det känns lätt eller hårt."
+        }
+      }
+    },
+    {
+      "week": 38,
+      "badge": "F5",
+      "phase": "5",
+      "phase_name": "Frankfurtblock",
+      "start_date": "2026-09-14",
+      "end_date": "2026-09-20",
+      "total_km": 104,
+      "start_weight": 75.7,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 75.7,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 5x5km @ 4:16-4:20/km",
+          "description": "4km uppv + 5x5km + 1km Z2-vila/drag + 2km nerv",
+          "km": 30,
+          "gel": "Gel km 10 + var 30 min – exakt loppprotokoll",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 4343,
+          "weight": 75.7,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2+k 45'",
+          "km": 9,
+          "why": "Återhämtningspass + krampprevention (8 min: vadhävningar, nordic curls, fotrullning). Onsdag är rätt dag – benen hinner återhämta sig till torsdagens pendel.",
+          "kcal": 2765,
+          "weight": 75.7,
+          "how": "Z2 återhämtning, sedan lägg till 8 min krampprevention i nerv-fasen: 3×15 excentriska tåhävningar + 2×10 Nordic curls + fotrullning. Gör detta konsekvent varje onsdag."
+        },
+        "thursday": {
+          "title": "PENDEL progressivt 30km",
+          "description": "Z2 km 1-22 – sista 8km @ 4:16-4:20/km",
+          "km": 30,
+          "gel": "Gel km 10 + km 20 + km 25 – öva 3 gels",
+          "why": "Veckans nyckelpass. Progressivt avslut i Frankfurtpace under trötthet. Kroppen måste lära sig detta – det går inte att improvisera på tävlingsdagen.",
+          "kcal": 3893,
+          "weight": 75.7,
+          "how": "Starta i Z2 de första 75% av distansen. Sista 6-10 km: progressivt upp till Frankfurtpace (4:16-4:22/km). Kroppen är trött – det är exakt poängen. Håll kadensen hög (185+) när farten stiger. Ta gel var 35-40 min."
+        },
+        "friday": {
+          "title": "Z2 latt 45'",
+          "km": 9,
+          "why": "Aktiv återhämtning. Ökar blodflöde och påskyndar läkning utan att kosta någonting. Puls styr – aldrig över 145.",
+          "kcal": 2765,
+          "weight": 75.6,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2593,
+          "weight": 75.6,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 13km @ 4:16-4:22/km + 2km nerv",
+          "km": 17,
+          "gel": "Gel vid km 9 – öva under Frankfurtfart",
+          "why": "Frankfurtspecifikt söndagspass. Progressivt eller HM-farts-intervaller – båda bygger buffert ovanför tävlingspace. Söndagen är veckans race-rehearsal.",
+          "kcal": 3229,
+          "weight": 75.6,
+          "how": "Värm upp 2 km. Mellansektion i Frankfurtpace (4:16-4:22/km) – fokus på kontroll och ekonomi. Nerv 2 km. Det är HÄR pacekänslan byggs. Notera om det känns lätt eller hårt."
+        }
+      }
+    },
+    {
+      "week": 39,
+      "badge": "F6",
+      "phase": "6",
+      "phase_name": "Formtoppning Frankfurt",
+      "start_date": "2026-09-21",
+      "end_date": "2026-09-27",
+      "total_km": 87,
+      "start_weight": 75.6,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 35'",
+          "km": 6,
+          "why": "Taper – minimalt stimuli, maximalt bevarad form. Rör benen utan att belasta.",
+          "kcal": 2591,
+          "weight": 75.6,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 3x5km @ 4:16-4:22/km",
+          "description": "4km uppv + 3x5km + 1km Z2-vila + 3km nerv",
+          "km": 22,
+          "gel": "Gel km 10 – bekräfta att magen sitter inför Frankfurt",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 3783,
+          "weight": 75.6,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2 latt 30'",
+          "km": 5,
+          "why": "Taper – minimalt stimuli. Rör benen utan att belasta. Vila ÄR träning nu.",
+          "kcal": 2533,
+          "weight": 75.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "thursday": {
+          "title": "PENDEL 26km",
+          "description": "Z2 km 1-22 – sista 4km @ 4:16-4:22/km",
+          "km": 26,
+          "gel": "Gel km 10 + km 18 – sista gelövning",
+          "why": "Sista riktiga långpass. Progressivt avslut bekräftar att Frankfurtpace sitter. Volymen minskar vecka för vecka nu.",
+          "kcal": 3673,
+          "weight": 75.5,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": {
+          "title": "Z2 latt 30'",
+          "km": 5,
+          "why": "Taper – minimalt stimuli. Rör benen utan att belasta. Vila ÄR träning nu.",
+          "kcal": 2533,
+          "weight": 75.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 50'",
+          "km": 9,
+          "why": "Taper – aerob volym utan belastning. Håll benen lösa inför söndagens maratontempopass.",
+          "kcal": 2765,
+          "weight": 75.5,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 10km @ 4:16-4:22/km + 2km nerv",
+          "km": 14,
+          "gel": "Gel vid km 8 – sista gången du övar under Frankfurtfart",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 3055,
+          "weight": 75.4,
+          "how": "Värm upp 2 km. Mellansektion i Frankfurtpace (4:16-4:22/km) – fokus på kontroll och ekonomi. Nerv 2 km. Det är HÄR pacekänslan byggs. Notera om det känns lätt eller hårt."
+        }
+      }
+    },
+    {
+      "week": 40,
+      "badge": "F6",
+      "phase": "6",
+      "phase_name": "Formtoppning Frankfurt",
+      "start_date": "2026-09-28",
+      "end_date": "2026-10-04",
+      "total_km": 73,
+      "start_weight": 75.4,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 35'",
+          "km": 6,
+          "why": "Taper – minimalt stimuli, maximalt bevarad form. Rör benen utan att belasta.",
+          "kcal": 2591,
+          "weight": 75.4,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "MarInt 3x5km @ 4:16-4:22/km",
+          "description": "4km uppv + 3x5km + 1km Z2-vila + 3km nerv",
+          "km": 22,
+          "gel": "Gel km 10 – bekräfta att magen sitter inför Frankfurt",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 3783,
+          "weight": 75.4,
+          "how": "Värm upp 4 km Z2. Intervaller med 1 km Z2-vila. Pace 4:16-4:22/km – detta är din sub-3:00 pace. I de sista dragen: håll formen (armar framåt, hög kadens) när det börjar dra."
+        },
+        "wednesday": {
+          "title": "Z2 latt 30'",
+          "km": 5,
+          "why": "Taper – minimalt stimuli. Rör benen utan att belasta. Vila ÄR träning nu.",
+          "kcal": 2533,
+          "weight": 75.4,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "thursday": {
+          "title": "PENDEL 22km",
+          "description": "Z2 km 1-18 – sista 4km @ 4:16-4:22/km",
+          "km": 22,
+          "gel": "Gel km 10 + km 14 – sista gelövning",
+          "why": "Sista riktiga långpass. Progressivt avslut bekräftar att Frankfurtpace sitter. Volymen minskar vecka för vecka nu.",
+          "kcal": 3453,
+          "weight": 75.4,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": {
+          "title": "Z2 latt 30'",
+          "km": 5,
+          "why": "Taper – minimalt stimuli. Rör benen utan att belasta. Vila ÄR träning nu.",
+          "kcal": 2533,
+          "weight": 75.3,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Styrka 60'",
+          "km": 0,
+          "why": "Excentriska tåhävningar är viktigast mot kramp. Nordic curls skyddar hamstrings. Bulgarian split squat bygger höftstyrka. 1 pass/vecka räcker – mer skadar löpvolym.",
+          "kcal": 2593,
+          "weight": 75.3,
+          "how": "Excentriska tåhävningar: 3×15 per fot (sänk 3 sek). Nordic curls: 3×8 med bromsfas. Bulgarian split squat: 3×10 per ben. Bålövningar: plankor 3×45 sek. Ta 90 sek vila mellan set. Total tid ~55-65 min."
+        },
+        "sunday": {
+          "title": "2km uppv + 9km @ 4:16-4:22/km + 2km nerv",
+          "km": 13,
+          "gel": "Gel vid km 8 – sista gången du övar under Frankfurtfart",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2997,
+          "weight": 75.3,
+          "how": "Värm upp 2 km. Mellansektion i Frankfurtpace (4:16-4:22/km) – fokus på kontroll och ekonomi. Nerv 2 km. Det är HÄR pacekänslan byggs. Notera om det känns lätt eller hårt."
+        }
+      }
+    },
+    {
+      "week": 41,
+      "badge": "DL",
+      "phase": "6",
+      "phase_name": "Formtoppning Frankfurt",
+      "start_date": "2026-10-05",
+      "end_date": "2026-10-11",
+      "total_km": 81,
+      "start_weight": 75.3,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 35'",
+          "km": 6,
+          "why": "Taper – minimalt stimuli, maximalt bevarad form. Rör benen utan att belasta.",
+          "kcal": 2591,
+          "weight": 75.3,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "PENDEL lätt 22km",
+          "description": "2x3km @ 4:16-4:22/km inbakat – resten Z1-Z2",
+          "km": 22,
+          "gel": "Gel km 10 – bekräfta att magen sitter inför Frankfurt",
+          "why": "Nervintervaller i Frankfurtpace – bekräftar att formen sitter. Kör dessa lätt och kontrollerat, inte hårt.",
+          "kcal": 3453,
+          "weight": 75.3,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "Z2 latt 30'",
+          "km": 5,
+          "why": "Taper – minimalt stimuli. Rör benen utan att belasta. Vila ÄR träning nu.",
+          "kcal": 2533,
+          "weight": 75.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "thursday": {
+          "title": "PENDEL 22km",
+          "description": "Jämn Z1-Z2 hela vägen – spara ben",
+          "km": 22,
+          "gel": "Gel km 10 + km 14 – sista gelövning",
+          "why": "Sista riktiga långpass. Progressivt avslut bekräftar att Frankfurtpace sitter. Volymen minskar vecka för vecka nu.",
+          "kcal": 3453,
+          "weight": 75.2,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": {
+          "title": "Z2 latt 30'",
+          "km": 5,
+          "why": "Taper – minimalt stimuli. Rör benen utan att belasta. Vila ÄR träning nu.",
+          "kcal": 2533,
+          "weight": 75.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "saturday": {
+          "title": "Z2 latt 50'",
+          "km": 9,
+          "why": "Taper – aerob volym utan belastning. Håll benen lösa inför söndagens maratontempopass.",
+          "kcal": 2765,
+          "weight": 75.2,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "sunday": {
+          "title": "2km uppv + 8km @ 4:20-4:28/km + 2km nerv (DL)",
+          "km": 12,
+          "gel": "Gel vid km 8 – sista gången du övar under Frankfurtfart",
+          "why": "Maratontempo i miniformat. Tränar pacekänsla och gel-intag under rätt ansträngning. Hjärnträning lika mycket som benträning – bekanta dig med hur rätt fart känns.",
+          "kcal": 2939,
+          "weight": 75.2,
+          "how": "Värm upp 2 km. Mellansektion i Frankfurtpace (4:16-4:22/km) – fokus på kontroll och ekonomi. Nerv 2 km. Det är HÄR pacekänslan byggs. Notera om det känns lätt eller hårt."
+        }
+      }
+    },
+    {
+      "week": 42,
+      "badge": "F6",
+      "phase": "6",
+      "phase_name": "Formtoppning Frankfurt",
+      "start_date": "2026-10-12",
+      "end_date": "2026-10-18",
+      "total_km": 99,
+      "start_weight": 75.1,
+      "days": {
+        "monday": {
+          "title": "Z2 latt 35'",
+          "km": 6,
+          "why": "Taper – minimalt stimuli, maximalt bevarad form. Rör benen utan att belasta.",
+          "kcal": 2591,
+          "weight": 75.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "tuesday": {
+          "title": "PENDEL Z1 22km",
+          "description": "3x2km @ 4:16-4:22/km inbakat",
+          "km": 22,
+          "why": "Sista pendeln med Frankfurtpace inbakat. Bekräftar att farten sitter utan att trötta. Vila resten av veckan.",
+          "kcal": 3519,
+          "weight": 75.1,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "wednesday": {
+          "title": "Z2 latt 25'",
+          "km": 4,
+          "why": "Taper – aktivera cirkulationen utan att belasta muskler. Puls under 120.",
+          "kcal": 2475,
+          "weight": 75.1,
+          "how": "Absolut lägsta puls. Första passet efter hård dag – gå om benen är tunga. Mål: blodflöde och läkning, inte träning. Puls under 135 hela vägen."
+        },
+        "thursday": {
+          "title": "PENDEL Z1-Z2 22km",
+          "description": "OBS: 3 dgr före lopp – max Z1",
+          "km": 22,
+          "why": "3 dagar till Frankfurt – pendeln på absolut Z1. Puls under 125 om möjligt. Fokus på att känna sig lätt.",
+          "kcal": 3519,
+          "weight": 75.1,
+          "how": "Pendlingspass – sätt pace direkt, lugnt och kontrolleratt. Undvik att dra iväg i pulsen om vägen är backig. Bär lätt ryggsäck (max 5 kg). Ät och drick normalt innan."
+        },
+        "friday": null,
+        "saturday": {
+          "title": "Nerv 20' - 3x100m stretchlopp",
+          "km": 3,
+          "why": "Sista aktiveringspasset. Korta strides bekräftar att benen är snabba och redo. Vila resten av dagen.",
+          "kcal": 2417,
+          "weight": 75.0,
+          "how": "20-30 min lätt Z1 jogg (puls max 120). Sedan 4×100m i tävlingstakt (inte spurt) med 90 sek gångvila. Avslutar med 5 min stretching. Känn att benen studsar och är snabba."
+        },
+        "sunday": {
+          "title": "FRANKFURT",
+          "description": "42km",
+          "km": 42,
+          "why": "Negativ split: km 0-10 lugnt (4:20-4:22), km 10-25 stabilt (4:16-4:19), km 25+ ge allt. Gel km 15/22/30/36. Elektrolyter vid ALLA stationer. HM-split mål ~1:28-1:29.",
+          "kcal": 5099,
+          "weight": 75.0,
+          "how": "Genomför passet enligt beskrivningen ovan med fokus på rätt puls och kontrollerad fart."
+        }
+      }
+    },
+    {
+      "week": 43,
+      "badge": "TAV",
+      "phase": "6",
+      "phase_name": "Formtoppning Frankfurt",
+      "start_date": "2026-10-19",
+      "end_date": "2026-10-25",
+      "total_km": 0,
+      "start_weight": 75.0,
+      "days": {
+        "monday": null,
+        "tuesday": {
+          "title": "Vila/promenad",
+          "km": 4,
+          "why": "Post-Frankfurt – vila är träning nu. Promenera om du vill röra dig. Lät kroppen fira och återhämta sig.",
+          "kcal": 2475,
+          "weight": 75.0,
+          "how": "Vila är träning. Om du absolut vill röra dig: 20-30 min promenad i lugnt tempo. Inget joggande. Fokus på sömn, mat och vätskeintag. Du blir starkare av att vila nu."
+        },
+        "wednesday": null,
+        "thursday": {
+          "title": "Vila/promenad",
+          "km": 4,
+          "why": "Post-Frankfurt – vila är träning nu. Promenera om du vill röra dig. Lät kroppen fira och återhämta sig.",
+          "kcal": 2475,
+          "weight": 75.0,
+          "how": "Vila är träning. Om du absolut vill röra dig: 20-30 min promenad i lugnt tempo. Inget joggande. Fokus på sömn, mat och vätskeintag. Du blir starkare av att vila nu."
+        },
+        "friday": null,
+        "saturday": null,
+        "sunday": {
+          "title": "Z1 latt 30'",
+          "km": 5,
+          "why": "Sista passet i planen. Avsluta med en lätt jogg och reflektera över resan från v8 till hit.",
+          "kcal": 2533,
+          "weight": 75.0,
+          "how": "Mycket lugnt jogg (puls under 130). Inga krav på fart eller distans. Syftet är att aktivera cirkulationen och hålla löprytmen levande – inte att träna. Gå om du föredrar det."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Maratonplan">
+  <meta name="theme-color" content="#1e3a5f">
+  <meta name="description" content="Personlig maratonplan 2026 – sub 3:15 Stockholm och sub 3:00 Frankfurt">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Maratonplan 2026</title>
+</head>
+<body>
+
+<div id="loading" style="position:fixed;inset:0;background:#0f172a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;z-index:999">
+  <div style="width:40px;height:40px;border:3px solid #334155;border-top-color:#3b82f6;border-radius:50%;animation:spin .8s linear infinite"></div>
+  <p style="color:#64748b;font-size:.8rem">Laddar plan…</p>
+  <style>@keyframes spin{to{transform:rotate(360deg)}}</style>
+</div>
+
+<div id="app">
+  <header>
+    <div class="hl">
+      <h1>Maratonplan 2026</h1>
+      <p>Sub 3:15 Stockholm 30 maj · Sub 3:00 Frankfurt 25 okt</p>
+    </div>
+    <button class="ibtn" id="btod" title="Gå till idag">📍</button>
+  </header>
+
+  <!-- Week screen -->
+  <div id="screen-week">
+    <div class="pbanner p1" id="pb">
+      <span id="pbl"></span>
+      <span id="pbb"></span>
+    </div>
+    <div class="wnav">
+      <button class="nbtn" id="bprev">‹</button>
+      <div class="wni">
+        <div class="wnum" id="wnum"></div>
+        <div class="wdt" id="wdt"></div>
+        <div class="wkm" id="wkm"></div>
+      </div>
+      <button class="nbtn" id="bnext">›</button>
+    </div>
+    <div class="dtabs" id="dtabs"></div>
+    <main id="mc">
+      <div class="card" id="pc"></div>
+    </main>
+  </div>
+
+  <!-- Overview screen -->
+  <div id="screen-overview" style="display:none"></div>
+
+  <!-- Stats screen -->
+  <div id="screen-stats" style="display:none"></div>
+
+  <!-- Bottom nav -->
+  <nav class="bottom-nav">
+    <button class="nb act" data-s="w"><span class="ni">📅</span>Vecka</button>
+    <button class="nb" data-s="o"><span class="ni">📋</span>Alla veckor</button>
+    <button class="nb" data-s="s"><span class="ni">📊</span>Statistik</button>
+  </nav>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
