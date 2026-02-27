@@ -15,8 +15,9 @@ function fdate(iso){const d=new Date(iso+'T00:00:00');const m=['jan','feb','mar'
 async function init(){
   const res=await fetch('plan_data.json');
   DATA=await res.json();
-  try{const s=JSON.parse(localStorage.getItem('mp26'));if(s){wi=Math.min(s.wi||0,DATA.weeks.length-1);di=Math.min(s.di||0,6);sc=s.sc||'w';}}
-  catch(e){wi=cwi();di=cdi();}
+  wi=cwi();di=cdi();
+  try{const s=JSON.parse(localStorage.getItem('mp26'));if(s){sc=s.sc||'w';}}
+  catch(e){}
   document.getElementById('loading').style.display='none';
   render();
 }
